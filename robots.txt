@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 
-# Point to sitemap location
-Sitemap: https://www.pictorservices.com/sitemap.xml
+# Block non-page data files from being indexed directly
+Disallow: /*.json$
+
+# Sitemap location
+Sitemap: https://pictorservices.com/sitemap.xml
